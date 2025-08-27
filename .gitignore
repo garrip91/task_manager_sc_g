@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtualenv
+venv/
+*/venv/
+task_manager_venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# alembic
+migrations/versions/*.pyc
+
+# локальные конфиги
+.env
+.env.local
+
+# postgres локальные
+postgres_data/
+pgdata/
+
+tree.txt

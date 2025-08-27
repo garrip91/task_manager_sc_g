@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# venv
+venv/
+*/venv/
+task_manager_venv/
+
+# git
+.git
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# tests cache
+.pytest_cache/
+
+# локальные конфиги
+.env.local
+.DS_Store
+
+# скрипты
+remove_pycache.sh
+clean_docker.sh
+
+# postgres локальные
+postgres_data/
+pgdata/
+
+README.md
+tree.txt
